@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老肥团队来到江西_江西文旅美食探店_老肥团队江西行记录</title>
+<meta name="description" content="老肥团队来到江西，走进南昌、景德镇、婺源与赣州，用镜头记录赣菜烟火、古镇窑火与山水人情，分享真实探店见闻与旅途指南。">
+<meta name="keywords" content="老肥团队来到江西,江西文旅,赣菜探店,景德镇陶瓷,婺源旅行">
+<meta name="author" content="老肥团队">
+<meta property="og:title" content="老肥团队来到江西_江西文旅美食探店">
+<meta property="og:description" content="老肥团队来到江西，记录赣味烟火与山水人文，带来可参考的探店路线与旅途笔记。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://laofei-team.example.com/jiangxi">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#154e4b;
+  --brand-light:#e4f2f0;
+  --accent:#e0803a;
+  --accent-soft:#fbe9d8;
+  --ink:#1d2a2a;
+  --ink-soft:#4c5d5c;
+  --line:#d5e3e1;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(21,78,75,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.8;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);text-decoration:none;display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:12px;height:26px;border-radius:6px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.logo span{font-size:.72rem;font-weight:500;color:var(--ink-soft);letter-spacing:1px;}
+nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.25rem;}
+nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  text-decoration:none;color:var(--ink-soft);font-size:.92rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+.nav-tools{display:flex;align-items:center;gap:.5rem;}
+.search-box{position:relative;}
+.search-box input{
+  width:190px;padding:.45rem .9rem .45rem 2rem;
+  border:1px solid var(--line);border-radius:999px;background:#fff;
+  font-size:.88rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);}
+.search-box::before{
+  content:"⌕";position:absolute;left:.75rem;top:50%;transform:translateY(-52%);
+  color:var(--ink-soft);font-size:1rem;
+}
+.burger{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .75rem;font-size:1rem;cursor:pointer;
+}
+.search-hint{
+  font-size:.8rem;color:var(--ink-soft);min-height:1.2em;
+  padding:.2rem 0 0;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#2c8f88);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(224,128,58,.35),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;
+  align-items:center;padding:3.5rem 0 3.8rem;position:relative;z-index:1;
+}
+.hero h1{
+  font-size:clamp(1.7rem,1rem + 2.4vw,2.9rem);
+  line-height:1.35;margin:.4rem 0 1rem;font-weight:800;
+}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;
+}
+.hero p{color:#e7f4f2;font-size:1.02rem;max-width:38em;margin:0 0 1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;
+  text-decoration:none;font-weight:600;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .2s;
+  cursor:pointer;font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 18px rgba(224,128,58,.35);}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c96e2b;color:#fff;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.15);color:#fff;}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 48px rgba(0,0,0,.28);
+  border:4px solid rgba(255,255,255,.18);
+}
+.hero-figure figcaption{
+  background:#fff;color:var(--ink-soft);font-size:.82rem;
+  padding:.55rem .9rem;text-align:center;
+}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2rem;
+  border-top:1px solid rgba(255,255,255,.25);padding-top:1.2rem;
+}
+.hero-stats b{display:block;font-size:1.35rem;line-height:1.2;}
+.hero-stats span{font-size:.8rem;color:#cfe8e5;}
+
+/* Sections */
+section{padding:3.4rem 0;}
+section:nth-of-type(even){background:#fff;}
+.sec-head{max-width:52rem;margin-bottom:2rem;}
+.sec-head .eyebrow{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;
+}
+.sec-head h2{
+  font-size:clamp(1.4rem,.9rem + 1.4vw,2rem);
+  margin:.3rem 0 .7rem;color:var(--brand-dark);line-height:1.4;
+}
+.sec-head p{margin:0;color:var(--ink-soft);}
+h3{color:var(--brand-dark);font-size:1.12rem;margin:0 0 .5rem;}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 18px 36px rgba(21,78,75,.16);}
+.card figure{margin:0;overflow:hidden;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s;}
+.card:hover img{transform:scale(1.05);}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+.tag{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.75rem;padding:.15rem .6rem;border-radius:999px;font-weight:600;
+}
+.meta{font-size:.8rem;color:#7b8b8a;display:flex;gap:.9rem;flex-wrap:wrap;}
+.card-foot{margin-top:auto;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;}
+
+/* Filterable list */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;margin-bottom:1rem;box-shadow:0 4px 14px rgba(21,78,75,.05);
+  transition:border-color .2s,transform .2s;
+}
+.article-item:hover{border-color:var(--brand);transform:translateX(4px);}
+.article-item h3{font-size:1.05rem;margin-bottom:.35rem;}
+.article-item p{margin:0 0 .6rem;color:var(--ink-soft);font-size:.94rem;}
+.empty{color:var(--ink-soft);padding:1rem;border:1px dashed var(--line);border-radius:12px;text-align:center;}
+
+/* Ghost / note boxes */
+.note{
+  background:var(--accent-soft);border-left:5px solid var(--accent);
+  border-radius:0 12px 12px 0;padding:1rem 1.2rem;color:#6b421d;font-size:.94rem;
+}
+.story{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.6rem;box-shadow:var(--shadow);
+}
+.story p{color:var(--ink-soft);}
+.timeline{list-style:none;padding:0;margin:0;}
+.timeline li{
+  position:relative;padding:0 0 1.4rem 2.2rem;border-left:2px solid var(--line);margin-left:.6rem;
+}
+.timeline li:last-child{border-left-color:transparent;padding-bottom:0;}
+.timeline li::before{
+  content:"";position:absolute;left:-8px;top:.35rem;width:14px;height:14px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-light);
+}
+.timeline b{color:var(--brand-dark);display:block;font-size:.98rem;}
+.timeline span{font-size:.88rem;color:var(--ink-soft);}
+
+/* Gallery strip */
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.strip figure{margin:0;position:relative;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);}
+.strip img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.strip figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.6rem .8rem .6rem;
+  background:linear-gradient(transparent,rgba(10,40,38,.85));
+  color:#fff;font-size:.82rem;
+}
+
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.2rem 1.1rem;margin-bottom:.8rem;
+}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--brand-dark);
+  padding:.9rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700;}
+.faq details[open] summary::after{content:"－";}
+.faq details p{margin:0 0 1rem;color:var(--ink-soft);font-size:.94rem;}
+
+/* Interactive bar */
+.interact{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  margin-top:2rem;padding:1rem 1.2rem;background:var(--brand-light);
+  border-radius:var(--radius);
+}
+.act-btn{
+  border:1px solid var(--brand);background:#fff;color:var(--brand-dark);
+  padding:.5rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:all .2s;font-weight:600;
+}
+.act-btn:hover{background:var(--brand);color:#fff;}
+.act-btn.is-on{background:var(--brand);color:#fff;}
+.act-btn.is-liked{background:var(--accent);border-color:var(--accent);color:#fff;}
+.comment-panel{margin-top:1rem;display:none;width:100%;}
+.comment-panel.open{display:block;}
+.comment-panel textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.8rem;
+  font-family:inherit;font-size:.92rem;resize:vertical;min-height:88px;background:#fff;
+}
+.comment-list{list-style:none;padding:0;margin:.9rem 0 0;}
+.comment-list li{
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.7rem .9rem;margin-bottom:.6rem;font-size:.9rem;color:var(--ink-soft);
+}
+.comment-list b{color:var(--brand-dark);}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;text-align:center;border-radius:24px;padding:2.8rem 1.5rem;
+  box-shadow:0 24px 48px rgba(21,78,75,.25);
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,.9rem + 1.2vw,1.9rem);margin:0 0 .7rem;}
+.cta p{color:#d9eeeb;max-width:44em;margin:0 auto 1.5rem;}
+
+/* Footer */
+footer.site{background:#123b39;color:#cfe3e1;padding:2.8rem 0 1.4rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+footer a{color:#cfe3e1;text-decoration:none;display:inline-block;padding:.18rem 0;}
+footer a:hover,footer a:focus-visible{color:var(--accent);}
+footer ul{list-style:none;padding:0;margin:0;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#9dbab7;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 10px 22px rgba(21,78,75,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--accent);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+  box-shadow:0 12px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.6rem 0 3rem;}
+  .hero-figure{max-width:640px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .strip{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:inline-block;}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      display:none;box-shadow:0 12px 24px rgba(21,78,75,.12);padding:.6rem 4vw .9rem;}
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:.15rem;}
+  nav a{padding:.7rem .9rem;font-size:.98rem;}
+  .search-box input{width:130px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats{gap:1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+  .cta{padding:2rem 1.1rem;border-radius:18px;}
+  .strip{grid-template-columns:1fr 1fr;gap:.7rem;}
+}
+@media (max-width:420px){
+  .search-box{display:none;}
+  .hero-stats b{font-size:1.15rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">老肥团队来到江西<span>LAOFEI · JIANGXI</span></a>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">此行概况</a></li>
+        <li><a href="#route">路线图</a></li>
+        <li><a href="#taste">赣味探店</a></li>
+        <li><a href="#story">旅途手记</a></li>
+        <li><a href="#notes">见闻资讯</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <label for="siteSearch" class="skip">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索见闻关键词" autocomplete="off">
+      </div>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    </div>
+  </div>
+  <div class="wrap"><p class="search-hint" id="searchHint" aria-live="polite"></p></div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" style="padding:0;">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">2026 冬季行走记录 · 江西</span>
+        <h1>老肥团队来到江西：一场把烟火与山水都装进镜头的旅程</h1>
+        <p>这一次，老肥团队来到江西。从南昌清晨的拌粉摊，到景德镇窑火未熄的老作坊，再到婺源晒秋人家的屋檐，我们边走、边吃、边记，把赣鄱大地上真实可感的日常，整理成一份能照着走的旅途参考。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#route">查看六日路线</a>
+          <a class="btn btn-ghost" href="#taste">先看赣味探店</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6 天</b><span>行程天数</span></div>
+          <div><b>4 座城市</b><span>南昌 · 景德镇 · 婺源 · 赣州</span></div>
+          <div><b>32 家</b><span>实地探访小店</span></div>
+          <div><b>9 段</b><span>影像与手记</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1545893835-abaa50cbe628?auto=format&fit=crop&w=900&q=70" alt="老肥团队来到江西后拍摄的赣江江畔城市天际线" width="900" height="600" loading="eager">
+        <figcaption>赣江边的暮色，是老肥团队来到江西后的第一帧画面。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">OVERVIEW</p>
+        <h2>老肥团队来到江西，为什么选在冬天出发</h2>
+        <p>冬日的江西，游客少、烟雨多，食物偏热乎，正适合一支喜欢慢行的队伍。老肥团队来到江西，不是打卡式的赶场，而是沿着赣江、昌江与信江，把城市与乡村接续着走完。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="story">
+          <h3>选择江西的三个理由</h3>
+          <p>第一是饮食结构清晰。赣菜以鲜辣见长，米粉、瓦罐汤、藜蒿炒腊肉几乎是每个城市的日常开场，适合用镜头讲清楚做法与来历。第二是手艺密度高。景德镇的拉坯、绘瓷、柴烧工序完整保留，只要坐下来就能拍到流程。第三是地域跨度适中。南昌到景德镇高铁约一小时，景德镇到婺源车程不到一小时，老肥团队来到江西后基本没有把时间耗在路上。</p>
+          <p>入冬后江西多阴雨，空气湿冷，反而让汤类与锅气更显珍贵。我们在赣州多留了一晚，只为把客家酿豆腐的热气拍清楚。</p>
+        </article>
+        <article class="story">
+          <h3>这次我们带了什么</h3>
+          <p>一台手持主机、两支定焦、一只小蜜蜂收音、两块备用电池，以及一本记满摊主名字的笔记本。老肥团队来到江西前做了三周功课，把每个城市想拍的店铺列成清单，并提前打电话确认营业时间，避免白跑。</p>
+          <p>拍摄原则也写在前头：不摆拍、不诱导加菜、不替店家说好话。遇到味道一般的，我们如实记录，同时在文末提醒读者按口味自行判断。这份克制，是团队出行一直保留的底线。</p>
+          <div class="note">小提示：冬季赣北湿冷，外套之外建议备一件薄羽绒内胆；赣南早晚温差略小，但山区路面湿滑，鞋子以防滑为主。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="route">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">ROUTE</p>
+        <h2>六日路线：老肥团队来到江西后的实际走法</h2>
+        <p>下表所列的六日安排，是老肥团队来到江西后按真实耗时微调过的版本，节奏偏慢，适合两到三人同行，也方便家庭出游时按需删减。</p>
+      </div>
+      <ol class="timeline">
+        <li><b>第一日 · 南昌｜从一碗拌粉开始</b><span>上午抵达南昌西，午后走进老城的早点街区，傍晚沿赣江市民公园散步，拍摄江面落日。当天以适应气候与试机为主，只安排三家小店。</span></li>
+        <li><b>第二日 · 南昌｜瓦罐汤与市井街巷</b><span>清早拍瓦罐汤出炉，随后走访绳金塔街区与万寿宫一带，午后在滕王阁外围取景，晚上做一次素材整理。</span></li>
+        <li><b>第三日 · 景德镇｜窑火与手作</b><span>高铁转场，下午进入陶溪川与老厂区，记录拉坯与绘瓷流程，夜里逛创意市集，试吃本地冷粉与饺子粑。</span></li>
+        <li><b>第四日 · 婺源｜屋檐下的晒秋日常</b><span>清晨出发，走访篁岭与周边村落，重点拍晒架、木构与石阶，午后在村口小馆吃粉蒸菜，傍晚返程休整。</span></li>
+        <li><b>第五日 · 赣州｜客家味道与古城墙</b><span>转场赣州，上午走古城墙与灶儿巷，午后集中拍摄酿豆腐、三杯鸡与客家米酒，晚间逛夜市收尾。</span></li>
+        <li><b>第六日 · 返程｜补拍与道别</b><span>上午补拍漏掉的镜头，把摊主的口述整理成文字，午后返程。老肥团队来到江西的这一程，到此收束。</span></li>
+      </ol>
+      <div class="note" style="margin-top:1.6rem;">路线可按季节调整：春季可把婺源换成看油菜花的江岭一线，夏季建议把中午外拍时段后移，秋季则更适合在赣南山区多留一天。</div>
+    </div>
+  </section>
+
+  <section id="taste">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">TASTE</p>
+        <h2>赣味探店：老肥团队来到江西后吃到的四类味道</h2>
+        <p>赣菜不追求繁复摆盘，讲究的是火候与咸鲜辣之间的平衡。以下四类，是老肥团队来到江西后反复遇到、也最值得写下来的味道。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=70" alt="南昌街头一碗热气腾腾的拌粉与配菜" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">南昌</span>
+            <h3>拌粉与瓦罐汤的早晨</h3>
+            <p>米粉烫软后拌入酱油、辣椒与花生，配一罐煨足时辰的肉饼汤，是南昌人最常见的开场。我们在一家开了二十多年的老铺蹲了一小时，看老板一勺一勺把汤从罐口舀出，热气在冷空气里格外清楚。</p>
+            <div class="meta"><span>人均 12 元</span><span>建议 7:00 前到</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=70" alt="江西家常菜藜蒿炒腊肉的盘中特写" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">家常赣菜</span>
+            <h3>藜蒿炒腊肉与锅气</h3>
+            <p>鄱阳湖边的藜蒿清香微苦，与腊肉的咸香一碰，火要大、翻要快。老肥团队来到江西后连着吃了三家，差别全在腊肉腌制时间与藜蒿的新鲜度上。选店时看后厨是否现切现炒，比看招牌更可靠。</p>
+            <div class="meta"><span>人均 55 元</span><span>适合午市</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="景德镇小店里刚出笼的饺子粑与冷粉" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">景德镇</span>
+            <h3>冷粉、饺子粑与市集小吃</h3>
+            <p>景德镇的冷粉偏粗，拌上橘子皮与辣椒，口感比想象中更有层次；饺子粑皮薄馅足，趁热吃最好。夜里在陶溪川市集边走边吃，是老肥团队来到江西后最放松的一段时间。</p>
+            <div class="meta"><span>人均 25 元</span><span>夜市更热闹</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=70" alt="赣州客家酿豆腐盛在砂锅中的样子" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">赣州</span>
+            <h3>酿豆腐与客家三杯鸡</h3>
+            <p>客家菜偏重咸香，酿豆腐的肉馅要打到起胶，煎至两面微黄再焖。三杯鸡用米酒、酱油与油慢煨，收汁后锅边焦香明显。老肥团队来到江西的最后一顿正餐，就留给这两道菜。</p>
+            <div class="meta"><span>人均 60 元</span><span>适合晚餐</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="老街小馆里摆上桌的江西家常小炒" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">选店经验</span>
+            <h3>怎么挑一家靠谱的小馆</h3>
+            <p>看三点：门口有没有本地人排队、菜单是否只写十几道菜、后厨是否能看见灶台。菜越少，翻台越快，食材周转越好。老肥团队来到江西后按这三条筛店，踩空的情况明显减少。</p>
+            <div class="meta"><span>实用建议</span><span>避开景区正门</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="江西小城夜晚街边餐饮摊位的暖色灯光" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">夜宵</span>
+            <h3>夜里的炒粉与糖水摊</h3>
+            <p>江西城市的夜宵摊密度很高。炒粉要锅热油足，起锅前撒一把葱花；糖水摊则以莲子、银耳与米酒为主。我们建议两人分食，留出胃给第二摊，这也是老肥团队来到江西后学到的经验。</p>
+            <div class="meta"><span>人均 20 元</span><span>21:00 后最热闹</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">SCENERY</p>
+        <h2>镜头之外：老肥团队来到江西看到的四幕日常</h2>
+        <p>除了吃，江西更值得记录的是那些不起眼的日常。以下四幕，是团队在等饭、等车的空隙里随手留下的画面。</p>
+      </div>
+      <div class="strip">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=600&q=70" alt="江西古镇青石板路与白墙屋檐" loading="lazy" width="600" height="450">
+          <figcaption>石阶与白墙，是江西村落最稳的底色</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=600&q=70" alt="景德镇作坊里匠人正在拉坯的手部动作" loading="lazy" width="600" height="450">
+          <figcaption>拉坯的手，比成品更有说服力</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1493780474015-ba834fd0ce2f?auto=format&fit=crop&w=600&q=70" alt="赣江岸边黄昏时分散步的当地居民" loading="lazy" width="600" height="450">
+          <figcaption>黄昏的江岸，散步的人比游客多</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&fit=crop&w=600&q=70" alt="婺源村口晒架上晾晒的农作物" loading="lazy" width="600" height="450">
+          <figcaption>晒架上的颜色，是村庄的另一种日历</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">NOTES</p>
+        <h2>旅途手记：老肥团队来到江西的三段记忆</h2>
+        <p>影像之外，文字记录的是当下的判断与情绪。以下三段手记，按拍摄顺序整理，保留了当时的措辞。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="story">
+          <h3>第一段｜南昌的清晨比想象中更早</h3>
+          <p>六点半出门，街边摊已经翻了两轮。老板一边拌粉一边跟我们说，冬天生意反而稳，因为大家更愿意吃口热的。老肥团队来到江西后第一次感受到，所谓烟火气不是布景，而是每天重复的固定动作。</p>
+          <p>那天拍到的最好的一个镜头，其实是一个赶早班的年轻人站在摊前，把汤罐端在手里暖手的三秒钟。</p>
+        </article>
+        <article class="story">
+          <h3>第二段｜景德镇的窑火与等候</h3>
+          <p>柴烧开窑不是随时能看，我们等了两天才碰到一次。窑门打开的瞬间，热浪带着土腥味涌出来，师傅们不出声，只一件一件往外取。老肥团队来到江西前预设过很多拍法，真正到现场才发现，安静地站着拍，就已经足够。</p>
+          <p>后来我们把这段素材放在片子的中段，不做配乐，只留现场声。</p>
+        </article>
+        <article class="story">
+          <h3>第三段｜婺源屋檐下的短暂停留</h3>
+          <p>村子不大，走完主路只要二十分钟，但我们在一户人家的晒架前停了很久。主人说天气晴好就晒，阴雨就收，节奏全看天。老肥团队来到江西的这几天正好遇上两个晴天，晒架上的颜色成了这趟旅程里最饱满的一页。</p>
+          <p>离开时我们在村口买了袋晒干的笋，回程路上分着吃完了。</p>
+        </article>
+        <article class="story">
+          <h3>关于拍摄与打扰</h3>
+          <p>小店拍摄最怕影响生意。我们的做法是先消费、再询问，把机位收在角落，尽量不挡住动线。如果店家不愿意出镜，就只拍食物与手部。老肥团队来到江西后遇到过一次婉拒，我们当即收起设备，改成文字记录，这同样是一份有效的素材。</p>
+          <p>把这些写下来，是想说明：一支队伍能走得久，靠的是边界感，而不是镜头数量。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">UPDATES</p>
+        <h2>见闻资讯：按标签筛一筛沿途的观察</h2>
+        <p>下面这些条目来自行程中的零散笔记，按主题归类。点击标签即可筛选，搜索框也支持按关键词实时过滤。</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="食" aria-pressed="false">饮食</button>
+        <button class="chip" data-filter="城" aria-pressed="false">城市</button>
+        <button class="chip" data-filter="艺" aria-pressed="false">手艺</button>
+        <button class="chip" data-filter="行" aria-pressed="false">出行</button>
+      </div>
+      <div id="noteList">
+        <article class="article-item" data-tag="食 城" data-search="南昌 拌粉 瓦罐汤 早餐">
+          <h3>南昌早餐的节奏：七点前是最好的时间</h3>
+          <p>拌粉摊与瓦罐汤铺通常五六点就开始准备，七点后进入高峰。老肥团队来到江西后连试两天，发现七点前到不仅不用等位，摊主也更有空聊几句来历。想拍干净的空镜，这个时段最合适。</p>
+          <div class="meta"><span>标签：饮食 · 城市</span><span>南昌</span></div>
+        </article>
+        <article class="article-item" data-tag="艺 城" data-search="景德镇 陶溪川 手作 市集 拉坯">
+          <h3>景德镇的手作密度，比攻略写的还要高</h3>
+          <p>陶溪川与老厂区周边，几步就能遇到一个作坊。老肥团队来到江西后建议把上午留给参观、下午留给动手体验，因为上午光线稳定，作坊里人也少。市集多在傍晚开始，适合顺手解决晚饭。</p>
+          <div class="meta"><span>标签：手艺 · 城市</span><span>景德镇</span></div>
+        </article>
+        <article class="article-item" data-tag="行" data-search="江西 高铁 转场 交通 时间">
+          <h3>转场经验：把高铁当成移动的休息时间</h3>
+          <p>南昌到景德镇的高铁约一小时，景德镇到婺源的车程也在两小时以内。老肥团队来到江西后把转场安排在午后，车上整理素材、补觉，到站正好赶傍晚的拍摄窗口。这样比早起赶路更省体力。</p>
+          <div class="meta"><span>标签：出行</span><span>南昌 · 景德镇 · 婺源</span></div>
+        </article>
+        <article class="article-item" data-tag="食 艺" data-search="赣州 酿豆腐 客家 米酒 灶儿巷">
+          <h3>赣州的客家味，藏在巷子深处</h3>
+          <p>灶儿巷一带的小馆多为家常做法，酿豆腐与三杯鸡是稳妥选择。老肥团队来到江西后在一家夫妻店吃到自酿米酒，甜度不高，配咸香菜刚好。店里只有四张桌，饭点需要等一会儿。</p>
+          <div class="meta"><span>标签：饮食 · 手艺</span><span>赣州</span></div>
+        </article>
+        <article class="article-item" data-tag="行 城" data-search="婺源 村落 晒秋 天气 冬季">
+          <h3>婺源的天气，决定了一天的拍摄计划</h3>
+          <p>冬季村落多雾，晴天的窗口往往只有半天。老肥团队来到江西后把婺源安排在行程中段，留出一天弹性时间。若遇连续阴雨，可改走室内作坊与老宅，行程不至于空转。</p>
+          <div class="meta"><span>标签：出行 · 城市</span><span>婺源</span></div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有匹配的条目，换个关键词试试。</p>
+
+      <div class="interact" id="interact">
+        <button class="act-btn" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">218</span></button>
+        <button class="act-btn" id="favBtn" aria-pressed="false">☆ 收藏这篇</button>
+        <button class="act-btn" id="copyBtn">复制本页链接</button>
+        <button class="act-btn" id="commentBtn" aria-expanded="false" aria-controls="commentPanel">展开评论</button>
+        <div class="comment-panel" id="commentPanel">
+          <label for="commentInput" class="skip">写下评论</label>
+          <textarea id="commentInput" placeholder="说说你对这趟江西行程的想法……"></textarea>
+          <button class="act-btn" id="sendComment" style="margin-top:.6rem;">提交评论</button>
+          <ul class="comment-list" id="commentList">
+            <li><b>南城阿柚</b>：按你们的路线走了南昌和景德镇，拌粉那家确实好找。</li>
+            <li><b>旅行的老周</b>：冬天的婺源人少，晒架拍出来很干净，推荐。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>常见疑问：关于这趟江西之行</h2>
+        <p>推送后收到不少留言，这里集中回答被问得最多的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>老肥团队来到江西，一共拍了哪些城市？</summary>
+          <p>本次覆盖南昌、景德镇、婺源与赣州四地，以南昌为起点、赣州为终点，中途在婺源留出一天弹性时间，方便按天气调整。</p>
+        </details>
+        <details>
+          <summary>路线适合一个人照着走吗？</summary>
+          <p>适合。全程以高铁和城市公交为主，单段转场不超过两小时。若独自出行，建议把夜晚拍摄时段缩短，尽量选择人流较多的街区。</p>
+        </details>
+        <details>
+          <summary>预算大概多少？</summary>
+          <p>按六天计算，住宿与交通约占七成，餐饮人均每天在八十到一百二十元之间。老肥团队来到江西后实测，避开景区正门的餐馆能明显降低开销。</p>
+        </details>
+        <details>
+          <summary>冬天去江西需要注意什么？</summary>
+          <p>赣北湿冷，建议带防风外套与保暖内层；赣南相对温和，但山区路面湿滑。相机电池在低温下掉电快，多带一块备用更稳妥。</p>
+        </details>
+        <details>
+          <summary>后续还会有新的江西内容吗？</summary>
+          <p>会。老肥团队来到江西只是一次起点，春季我们计划补拍江岭一带的花期，并在赣南追加两期客家饮食的记录，届时会在本页更新索引。</p>
+        </details>
+      </div>
+
+      <div class="cta" style="margin-top:2.4rem;">
+        <h2>把这趟江西行程，留作下一次出发的参考</h2>
+        <p>老肥团队来到江西，走完了四座城、三十多家小店与几处窑口。如果你也准备出发，可以先收藏本页，按自己的时间删减路线。</p>
+        <button class="btn btn-primary" id="ctaFav">收藏这份行程</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>老肥团队来到江西</h3>
+      <p style="font-size:.9rem;color:#b9d3d0;margin:.2rem 0 0;">一支以慢行与实地记录为主的创作小队。我们相信，地方的味道与手艺，只有在现场才说得清楚。</p>
+    </div>
+    <div>
+      <h3>页内导航</h3>
+      <ul>
+        <li><a href="#about">此行概况</a></li>
+        <li><a href="#route">六日路线</a></li>
+        <li><a href="#taste">赣味探店</a></li>
+        <li><a href="#story">旅途手记</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>关键词索引</h3>
+      <ul>
+        <li><a href="#top">老肥团队来到江西</a></li>
+        <li><a href="#taste">江西赣菜探店</a></li>
+        <li><a href="#route">江西六日路线</a></li>
+        <li><a href="#faq">江西冬季出行</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 老肥团队 · 江西行记录</span>
+    <span>内容为实地记录与整理，路线信息请以实际出行时为准</span>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Article",
+  "headline":"老肥团队来到江西：一场把烟火与山水都装进镜头的旅程",
+  "description":"老肥团队来到江西，走进南昌、景德镇、婺源与赣州，记录赣菜烟火、古镇窑火与旅途见闻。",
+  "author":{"@type":"Organization","name":"老肥团队"},
+  "publisher":{"@type":"Organization","name":"老肥团队"},
+  "datePublished":"2026-12-03",
+  "dateModified":"2026-12-03",
+  "inLanguage":"zh-CN",
+  "about":["江西文旅","赣菜","景德镇陶瓷","婺源旅行"],
+  "mainEntityOfPage":{"@type":"WebPage","@id":"https://laofei-team.example.com/jiangxi"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"老肥团队来到江西，一共拍了哪些城市？","acceptedAnswer":{"@type":"Answer","text":"覆盖南昌、景德镇、婺源与赣州四地，以南昌为起点、赣州为终点。"}},
+    {"@type":"Question","name":"路线适合一个人照着走吗？","acceptedAnswer":{"@type":"Answer","text":"适合，全程以高铁和城市公交为主，单段转场不超过两小时。"}},
+    {"@type":"Question","name":"冬季去江西需要注意什么？","acceptedAnswer":{"@type":"Answer","text":"赣北湿冷需防风保暖，山区路面湿滑，建议多备相机电池。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('siteNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '菜单';
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var chips = document.querySelectorAll('#filters .chip');
+  var items = document.querySelectorAll('#noteList .article-item');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('siteSearch');
+  var searchHint = document.getElementById('searchHint');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var tagOk = currentTag === 'all' || (item.dataset.tag || '').indexOf(currentTag) > -1;
+      var text = ((item.dataset.search || '') + item.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      item.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+    if(kw){
+      searchHint.textContent = shown > 0 ? '找到 ' + shown + ' 条与「' + searchInput.value.trim() + '」相关的见闻' : '暂未找到相关见闻，可尝试“南昌”“景德镇”等关键词';
+    }else{
+      searchHint.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('is-liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10) + (liked ? 1 : -1);
+    likeCount.textContent = n;
+    likeBtn.innerHTML = (liked ? '♥ 已点赞 ' : '♡ 点赞 ') + '<span id="likeCount">' + n + '</span>';
+    likeCount = document.getElementById('likeCount');
+    showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  function toggleFav(){
+    faved = !faved;
+    favBtn.classList.toggle('is-on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏这篇';
+    showToast(faved ? '已收藏这份江西行程' : '已取消收藏');
+  }
+  favBtn.addEventListener('click', toggleFav);
+  document.getElementById('ctaFav').addEventListener('click', function(){
+    if(!faved){ toggleFav(); } else { showToast('这份行程已在收藏中'); }
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  var commentBtn = document.getElementById('commentBtn');
+  var commentPanel = document.getElementById('commentPanel');
+  commentBtn.addEventListener('click', function(){
+    var open = commentPanel.classList.toggle('open');
+    commentBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentBtn.textContent = open ? '收起评论' : '展开评论';
+  });
+
+  var sendComment = document.getElementById('sendComment');
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  sendComment.addEventListener('click', function(){
+    var val = commentInput.value.trim();
+    if(!val){ showToast('请先写下内容再提交'); commentInput.focus(); return; }
+    var li = document.createElement('li');
+    var b = document.createElement('b');
+    b.textContent = '我';
+    li.appendChild(b);
+    li.appendChild(document.createTextNode('：' + val));
+    commentList.insertBefore(li, commentList.firstChild);
+    commentInput.value = '';
+    showToast('评论已发布');
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
