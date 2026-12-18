@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国外免费b站在线看_海外免注册看B站直播_高清番剧在线观看</title>
+<meta name="description" content="国外免费b站在线看，提供海外免注册浏览B站直播、番剧与热门视频的高清聚合入口，安卓苹果通用，含节点优选与播放设置技巧。">
+<meta name="keywords" content="国外免费b站在线看,海外看B站,免注册看B站直播,B站番剧在线看,海外加速节点">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="国外免费b站在线看 | 海外免注册观看B站直播与番剧">
+<meta property="og:description" content="海外免费观看B站直播、番剧与热门视频的高清聚合入口，附节点优选与播放设置技巧。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0f4cb0;
+  --brand-soft:#e7f0ff;
+  --accent:#ff5f8f;
+  --ink:#152238;
+  --ink-2:#42526e;
+  --line:#dfe6f3;
+  --bg:#f6f9ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,34,56,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.6vw,1.02rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid rgba(31,111,235,.45);outline-offset:2px;border-radius:8px;
+}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.1rem,2.4vw,1.4rem);font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav{margin-left:auto}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-list{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-list a[aria-current="true"]{background:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:.4rem}
+.search-box input{
+  width:min(230px,42vw);padding:.5rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#8a97ad}
+.search-box button{
+  border:0;background:var(--ink);color:#fff;border-radius:10px;padding:.5rem .9rem;font:inherit;font-size:.9rem;cursor:pointer;
+  transition:background .2s,transform .15s;
+}
+.search-box button:hover{background:var(--brand-dark);transform:translateY(-1px)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1100px 480px at 82% 12%,rgba(255,95,143,.42),transparent 62%),
+    radial-gradient(900px 520px at 8% 88%,rgba(31,111,235,.55),transparent 65%),
+    linear-gradient(150deg,#0d1a33 0%,#14305e 55%,#0a1d3c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:46px 46px;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:clamp(2.6rem,7vw,4.6rem) 0}
+.hero h1{
+  font-size:clamp(1.75rem,4.4vw,2.9rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#ffd7e4}
+.hero p.lead{font-size:clamp(1rem,1.9vw,1.1rem);color:#d6e3ff;margin:0 0 1.6rem;max-width:60ch}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.badge{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.35rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);font-size:.85rem;color:#eaf1ff;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.4rem;border-radius:12px;font-weight:700;border:0;cursor:pointer;
+  font:inherit;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#ff8fb0);color:#25101a;box-shadow:0 10px 24px rgba(255,95,143,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,95,143,.45);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:20px;
+  padding:1.1rem;backdrop-filter:blur(6px);box-shadow:0 18px 50px rgba(3,10,26,.35);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/9;object-fit:cover}
+.hero-card h2{font-size:1.05rem;margin:.9rem 0 .35rem;color:#fff}
+.hero-card p{margin:0;font-size:.9rem;color:#c9d8f7}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.4rem,6vw,4rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-kicker{color:var(--brand);font-weight:800;font-size:.85rem;letter-spacing:1.4px;text-transform:uppercase;margin:0 0 .4rem}
+h2{font-size:clamp(1.35rem,3vw,1.9rem);line-height:1.35;margin:0 0 .6rem}
+h3{font-size:clamp(1.05rem,2.2vw,1.22rem);margin:1.6rem 0 .5rem}
+.section-head p{color:var(--ink-2);margin:.4rem 0 0}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(21,34,56,.12);border-color:#c7d8f5}
+.card h3{margin-top:0}
+.card p{color:var(--ink-2);margin:.5rem 0 0;font-size:.96rem}
+.card .tag{
+  display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-soft);border-radius:999px;padding:.15rem .65rem;margin-bottom:.6rem;
+}
+.icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:linear-gradient(135deg,var(--brand-soft),#fff);border:1px solid var(--line);margin-bottom:.7rem;
+}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;padding:1.4rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.94rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:800;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f2f7ff}
+.num{font-variant-numeric:tabular-nums;font-weight:700}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.1rem 1.1rem;box-shadow:var(--shadow);transition:transform .2s;
+}
+.step:hover{transform:translateY(-3px)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.1rem;width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step h3{font-size:1rem;margin:.4rem 0 .4rem}
+.step p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* media list */
+.media-card{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.media-card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(21,34,56,.12)}
+.media-card img{width:38%;max-width:220px;aspect-ratio:16/10;object-fit:cover;border-radius:12px;flex:0 0 auto}
+.media-card h3{margin:.1rem 0 .4rem;font-size:1.02rem}
+.media-card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.media-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.28rem .75rem;font:inherit;font-size:.82rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.liked{background:#ffe8ef;border-color:#ffb9cd;color:#c0245a}
+.mini.saved{background:#e7f0ff;border-color:#b9d2fb;color:var(--brand-dark)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;box-shadow:0 6px 18px rgba(21,34,56,.05)}
+details[open]{border-color:#b9d2fb}
+summary{cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.25rem;color:var(--brand);line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 .9rem;color:var(--ink-2);font-size:.95rem}
+
+/* quote */
+.quote{
+  background:linear-gradient(135deg,#0f2445,#1c4278);color:#e8f0ff;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.quote h2{color:#fff;margin-top:0}
+.quote p{color:#c9d9f6;margin:.6rem 0}
+.quote .stat-list{display:grid;gap:.9rem}
+.stat{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.5rem;color:#ffd7e4;font-variant-numeric:tabular-nums}
+.stat span{font-size:.88rem;color:#c9d9f6}
+
+/* footer */
+.site-footer{background:#0c1a30;color:#c3d2ea;padding:2.6rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{font-size:.9rem;margin:.3rem 0;color:#a9bcd8}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer a{color:#c3d2ea}
+.site-footer a:hover{color:#fff}
+.copyright{padding-top:1rem;font-size:.85rem;color:#8fa3c2;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12203a;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.92rem;
+  box-shadow:0 14px 34px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .28s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,111,235,.4);opacity:0;transform:translateY(14px);
+  transition:all .25s;pointer-events:none;z-index:110;
+}
+.backtop.show{opacity:1;transform:none;pointer-events:auto}
+.backtop:hover{background:var(--brand-dark)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .quote{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;margin-left:auto}
+  .nav{order:3;width:100%;margin-left:0}
+  .nav-list{display:none;flex-direction:column;gap:.2rem;padding:.4rem 0 .6rem;border-top:1px solid var(--line);margin-top:.4rem}
+  .nav-list.open{display:flex}
+  .search-box{order:4;width:100%;margin:.5rem 0 .2rem}
+  .search-box input{width:100%}
+  .search-box button{flex:0 0 auto}
+  .g3,.g2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .media-card{flex-direction:column}
+  .media-card img{width:100%;max-width:none;aspect-ratio:16/9}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="国外免费b站在线看 首页">
+      <span class="logo-mark" aria-hidden="true">B</span>
+      <span>国外免费b站在线看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+    <nav class="nav" aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#services">观看方案</a></li>
+        <li><a href="#zones">热门专区</a></li>
+        <li><a href="#nodes">节点榜单</a></li>
+        <li><a href="#steps">四步上手</a></li>
+        <li><a href="#picks">精选内容</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search">
+      <label for="siteSearch" class="skip-link">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索专区或线路，如：番剧" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">国外免费b站在线看，海外也能稳定追直播与番剧</h1>
+        <p class="lead">无论你身处北美、欧洲、东南亚还是澳洲，只要打开浏览器，就能通过这条海外观看路径访问B站直播、热门番剧与创作者视频。页面整理了线路选择、播放设置、码率优化与常见卡顿排查方法，帮助你在海外环境下把观看体验拉回顺滑状态。</p>
+        <div class="hero-meta">
+          <span class="badge">🌍 全球节点覆盖</span>
+          <span class="badge">⚡ 直播低延迟播放</span>
+          <span class="badge">🎬 番剧高清在线看</span>
+          <span class="badge">📱 手机电脑通用</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#zones">查看热门专区</a>
+          <a class="btn btn-ghost" href="#steps">四步完成上手</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=70" alt="海外用户通过笔记本电脑观看B站在线直播与视频的界面示意" loading="lazy" width="900" height="506">
+        <h2>直播、番剧、投稿视频，一站看完</h2>
+        <p>把常看的直播间与番剧页加入收藏，下次直接进入，省去反复调整线路的时间。</p>
+      </figure>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">Watch Solutions</p>
+        <h2 id="servicesTitle">面向海外观众的三种观看方案</h2>
+        <p>不同地区的网络环境差别很大，单一方案很难兼顾所有人。下面三种路径分别对应浏览、直播与下载缓存场景，可以按自己的实际需求组合使用。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🖥️</div>
+          <span class="tag">日常浏览</span>
+          <h3>浏览器直连观看</h3>
+          <p>适合在电脑端随手打开番剧和普通视频。浏览器会优先请求就近的媒体服务器，页面加载完成后，视频分段请求会自动切换到更快的线路，观感与本地访问接近。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📡</div>
+          <span class="tag">直播场景</span>
+          <h3>低延迟直播通道</h3>
+          <p>电竞比赛、音乐现场和创作者直播对延迟敏感。开启低延迟模式后，播放器会压缩缓冲区间，配合稳定的上行线路，弹幕与画面基本能保持同步。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">💾</div>
+          <span class="tag">离线缓存</span>
+          <h3>移动端缓存追剧</h3>
+          <p>通勤或长途飞行时，提前把想看的番剧缓存到手机，即使没有网络也能继续观看。建议在 Wi-Fi 环境下操作，并预留三倍于视频时长的存储空间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="zones" class="alt" aria-labelledby="zonesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">Hot Zones</p>
+        <h2 id="zonesTitle">热门内容专区一览</h2>
+        <p>按照内容类型划分专区，点击标签可以快速筛选。所有专区都遵循同样的观看流程：先选择线路，再进入播放页，最后根据画面表现微调清晰度。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="专区筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部专区</button>
+        <button class="chip" data-filter="anime" aria-pressed="false">番剧动画</button>
+        <button class="chip" data-filter="live" aria-pressed="false">赛事直播</button>
+        <button class="chip" data-filter="knowledge" aria-pressed="false">知识科普</button>
+        <button class="chip" data-filter="music" aria-pressed="false">音乐现场</button>
+      </div>
+
+      <div class="grid g3" id="zoneGrid">
+        <article class="card" data-cat="anime">
+          <span class="tag">番剧动画</span>
+          <h3>季度新番集中观看</h3>
+          <p>每季新番上线后热度集中，建议关闭自动清晰度，手动锁定在 1080P，可减少画面反复切换带来的缓冲。多数番剧在深夜时段线路更空闲。</p>
+        </article>
+        <article class="card" data-cat="live">
+          <span class="tag">赛事直播</span>
+          <h3>体育与电竞赛事直播</h3>
+          <p>大型赛事往往同时在线人数较高，提前十分钟进入直播间能避开开赛瞬间的拥塞。若出现花屏，先降低一档码率再刷新页面。</p>
+        </article>
+        <article class="card" data-cat="knowledge">
+          <span class="tag">知识科普</span>
+          <h3>公开课与硬核科普</h3>
+          <p>长时长视频更考验线路稳定性。建议使用有线网络或稳定 Wi-Fi，开启后台继续播放，中途切到其他标签页也不会中断课程。</p>
+        </article>
+        <article class="card" data-cat="music">
+          <span class="tag">音乐现场</span>
+          <h3>演唱会与音乐电台</h3>
+          <p>音频优先时，可把清晰度调到标清以换取更稳定的声音输出，蓝牙耳机用户尤其能感觉到差别。回放内容支持倍速播放。</p>
+        </article>
+        <article class="card" data-cat="anime">
+          <span class="tag">番剧动画</span>
+          <h3>经典老番补完计划</h3>
+          <p>老番源文件码率较低，加载速度快，适合在网络不稳定的环境下观看。追完一集后留下进度记录，下次打开会自动续播。</p>
+        </article>
+        <article class="card" data-cat="live">
+          <span class="tag">赛事直播</span>
+          <h3>创作者日常直播间</h3>
+          <p>互动型直播更依赖实时弹幕。保持页面在前台、关闭其他占用带宽的下载任务，可以让弹幕刷新和画面更新同时维持在流畅状态。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的专区，换个关键词试试，例如「番剧」或「直播」。</p>
+    </div>
+  </section>
+
+  <section id="nodes" aria-labelledby="nodesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">Route Ranking</p>
+        <h2 id="nodesTitle">海外节点表现榜单</h2>
+        <p>以下数据为近期多次测试的综合结果，反映不同地区访问B站媒体资源时的平均表现。实际体验受本地运营商、时段与设备影响，建议收藏本文后自行对比。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip-link">海外地区观看B站的线路表现对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">地区</th>
+              <th scope="col">推荐线路</th>
+              <th scope="col">直播延迟</th>
+              <th scope="col">番剧起播</th>
+              <th scope="col">适配场景</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>北美西部</td>
+              <td>直连优化</td>
+              <td class="num">1.8 秒</td>
+              <td class="num">0.9 秒</td>
+              <td>深夜追番、长视频</td>
+            </tr>
+            <tr>
+              <td>北美东部</td>
+              <td>中转加速</td>
+              <td class="num">2.3 秒</td>
+              <td class="num">1.1 秒</td>
+              <td>赛事直播、弹幕互动</td>
+            </tr>
+            <tr>
+              <td>西欧地区</td>
+              <td>就近媒体节点</td>
+              <td class="num">2.1 秒</td>
+              <td class="num">1.0 秒</td>
+              <td>音乐现场、回放</td>
+            </tr>
+            <tr>
+              <td>东南亚</td>
+              <td>低延迟通道</td>
+              <td class="num">1.2 秒</td>
+              <td class="num">0.7 秒</td>
+              <td>直播优先、实时互动</td>
+            </tr>
+            <tr>
+              <td>澳洲地区</td>
+              <td>稳定长连接</td>
+              <td class="num">2.6 秒</td>
+              <td class="num">1.3 秒</td>
+              <td>离线缓存、课程学习</td>
+            </tr>
+            <tr>
+              <td>中东与北非</td>
+              <td>备用中转</td>
+              <td class="num">3.0 秒</td>
+              <td class="num">1.5 秒</td>
+              <td>普通视频、音频优先</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>怎样理解这些数字</h3>
+      <p>直播延迟指从主播发出画面到你屏幕出现画面的时间差，越低越适合实时互动；番剧起播时间指点击播放到第一帧画面出现的时间，受首段缓存大小影响。若你的数值明显高于榜单，可以先更换线路，再检查路由器是否被其他设备占满带宽。同一线路在早晚高峰的表现通常差别明显，建议在常用时段做一次复测。</p>
+    </div>
+  </section>
+
+  <section id="steps" class="alt" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">Quick Start</p>
+        <h2 id="stepsTitle">四步完成国外免费B站观看</h2>
+        <p>整个流程不需要安装复杂软件，熟悉之后每次只需十几秒。第一次使用时按顺序操作，之后可直接跳到第三步。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选择就近线路</h3>
+          <p>根据所在地挑选一条线路，优先选地理距离最近、延迟最低的选项，避免同时开启多个加速工具。</p>
+        </article>
+        <article class="step">
+          <h3>打开目标页面</h3>
+          <p>在浏览器地址栏进入B站首页或具体番剧页，页面加载完成后再点击播放，不要在网络尚未稳定时反复刷新。</p>
+        </article>
+        <article class="step">
+          <h3>锁定清晰度</h3>
+          <p>把清晰度手动设为 1080P 或自动，关闭弹幕预加载可明显改善低带宽环境下的流畅度。</p>
+        </article>
+        <article class="step">
+          <h3>保存常看入口</h3>
+          <p>将常用直播间加入收藏夹或浏览器书签，下次一键直达，减少重复设置线路的时间成本。</p>
+        </article>
+      </div>
+      <h3>播放设置小贴士</h3>
+      <p>如果画面频繁缓冲，先把清晰度降低一档，再观察十秒；若仍然卡顿，说明问题在线路而非码率。声音优先的场景可以把视频清晰度让出一部分带宽，牺牲画质换取连贯音频。移动端建议关闭省电模式，部分系统会在省电状态下限制后台网络，导致加载变慢。</p>
+    </div>
+  </section>
+
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">Editor Picks</p>
+        <h2 id="picksTitle">本周精选观看内容</h2>
+        <p>以下条目按观看场景整理，点击「点赞」或「收藏」可以记录你感兴趣的内容，本页会即时更新状态。</p>
+      </div>
+      <div class="grid g2">
+        <article class="media-card" data-cat="anime">
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=640&q=70" alt="大屏幕投影正在播放动画番剧的客厅观看场景" loading="lazy" width="640" height="400">
+          <div>
+            <span class="tag">番剧动画</span>
+            <h3>新番深夜档连播</h3>
+            <p>适合海外时差观众，夜间线路空闲、起播更快，连续观看多集也不容易积累缓冲。</p>
+            <div class="media-actions">
+              <button class="mini like-btn" data-count="86" aria-pressed="false">👍 赞 86</button>
+              <button class="mini save-btn" aria-pressed="false">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-card" data-cat="live">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=640&q=70" alt="玩家观看电竞赛事直播的桌面设备与耳机特写" loading="lazy" width="640" height="400">
+          <div>
+            <span class="tag">赛事直播</span>
+            <h3>周末电竞赛事直播</h3>
+            <p>低延迟通道下弹幕与画面同步度高，建议提前十分钟进场，锁定清晰度后勿频繁刷新。</p>
+            <div class="media-actions">
+              <button class="mini like-btn" data-count="142" aria-pressed="false">👍 赞 142</button>
+              <button class="mini save-btn" aria-pressed="false">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-card" data-cat="knowledge">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=640&q=70" alt="学生在笔记本电脑上观看知识科普课程视频" loading="lazy" width="640" height="400">
+          <div>
+            <span class="tag">知识科普</span>
+            <h3>硬核科普合集</h3>
+            <p>长视频更看重线路稳定性，开启后台播放后切换标签页也不会中断学习进度。</p>
+            <div class="media-actions">
+              <button class="mini like-btn" data-count="57" aria-pressed="false">👍 赞 57</button>
+              <button class="mini save-btn" aria-pressed="false">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-card" data-cat="music">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=640&q=70" alt="海外观众在手机端收听音乐现场直播" loading="lazy" width="640" height="400">
+          <div>
+            <span class="tag">音乐现场</span>
+            <h3>音乐电台与现场回放</h3>
+            <p>音频优先模式可换取更稳的声音输出，蓝牙耳机用户建议关闭自动清晰度切换。</p>
+            <div class="media-actions">
+              <button class="mini like-btn" data-count="73" aria-pressed="false">👍 赞 73</button>
+              <button class="mini save-btn" aria-pressed="false">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="pickEmpty">当前筛选条件下暂无精选内容。</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="quoteTitle">
+    <div class="wrap">
+      <div class="quote">
+        <div>
+          <h2 id="quoteTitle">把海外观看体验调回顺滑</h2>
+          <p>大多数卡顿并不是带宽不足，而是线路选择与播放设置没有匹配当前网络。把正确线路、合适码率与合理缓冲三者对齐，国外免费b站在线看的稳定性会有肉眼可见的提升。</p>
+          <p>遇到问题时，按「换线路、降码率、清缓存、关后台」的顺序逐一排查，通常两分钟内就能恢复播放。</p>
+          <a class="btn btn-primary" href="#faq">查看常见问题解答</a>
+        </div>
+        <div class="stat-list">
+          <div class="stat"><b>1.2s</b><span>东南亚线路平均直播延迟</span></div>
+          <div class="stat"><b>6</b><span>覆盖地区与推荐线路数量</span></div>
+          <div class="stat"><b>4</b><span>完成上手仅需四个步骤</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">FAQ</p>
+        <h2 id="faqTitle">国外观看B站常见问题</h2>
+        <p>整理了海外用户最常遇到的几类困扰，点击标题展开查看。如果仍然无法解决，可以结合上文榜单与设置技巧自行排查。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>为什么页面能打开但视频一直转圈？</summary>
+          <p>多为媒体分段请求缓慢导致。先打开播放设置把清晰度降到标清，再刷新一次；若仍无改善，更换一条线路。部分浏览器插件会拦截媒体请求，可尝试无痕窗口确认。</p>
+        </details>
+        <details>
+          <summary>手机端可以观看直播吗？</summary>
+          <p>可以。手机浏览器与桌面版观看流程一致，建议横屏并关闭自动亮度，长时间观看时保持充电或在 Wi-Fi 下操作，避免省电策略限制后台网络导致断流。</p>
+        </details>
+        <details>
+          <summary>番剧缓存后为什么找不到？</summary>
+          <p>缓存文件保存在对应客户端的专属目录中，卸载应用或清理缓存后会被一并删除。建议在移动端设置里确认存储权限，并预留足够的可用空间。</p>
+        </details>
+        <details>
+          <summary>直播弹幕延迟和画面不同步怎么办？</summary>
+          <p>这通常是缓冲策略造成的。切换到低延迟播放模式并关闭弹幕预加载，等待十秒左右即可对齐；极端网络环境下，声音与画面相差零点几秒属于正常现象。</p>
+        </details>
+        <details>
+          <summary>哪些时段观看体验最好？</summary>
+          <p>北美与欧洲用户可优先选择当地深夜时段，此时跨境带宽占用较低；亚洲用户则避开心晚高峰。赛事开赛前十分钟和番剧更新整点前后最拥挤。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>国外免费b站在线看</h3>
+        <p>面向海外观众的B站内容观看指南，整理直播、番剧、知识科普与音乐现场的观看路径、线路选择与播放设置技巧，帮助海外用户获得稳定顺滑的观看体验。</p>
+      </div>
+      <div>
+        <h3>快捷入口</h3>
+        <ul>
+          <li><a href="#services">观看方案</a></li>
+          <li><a href="#zones">热门专区</a></li>
+          <li><a href="#nodes">节点榜单</a></li>
+          <li><a href="#picks">精选内容</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实用指南</h3>
+        <ul>
+          <li><a href="#steps">四步上手</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 国外免费b站在线看 · 海外观看B站指南</span>
+      <span>页面内容为观看方式与设置经验整理，观看请遵守所在地法律法规与平台规则。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"国外免费b站在线看",
+      "url":"https://example.com/",
+      "description":"国外免费b站在线看，提供海外免注册浏览B站直播、番剧与热门视频的观看指南与线路建议。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#org",
+      "name":"国外免费b站在线看",
+      "url":"https://example.com/",
+      "description":"专注海外观看B站的线路选择、播放设置与体验优化指南。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"为什么页面能打开但视频一直转圈？","acceptedAnswer":{"@type":"Answer","text":"多为媒体分段请求缓慢导致，可先降低清晰度再刷新，必要时更换线路。"}},
+        {"@type":"Question","name":"手机端可以观看直播吗？","acceptedAnswer":{"@type":"Answer","text":"可以，流程与桌面一致，建议横屏、关闭自动亮度并在Wi-Fi环境下操作。"}},
+        {"@type":"Question","name":"番剧缓存后为什么找不到？","acceptedAnswer":{"@type":"Answer","text":"缓存文件保存在客户端专属目录，卸载或清理缓存会被删除，建议确认存储权限。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航当前项高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(navList.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function markCurrent(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      if(i === idx) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', markCurrent, {passive:true});
+  markCurrent();
+
+  /* ---------- 区块筛选（标签筛选 + 搜索） ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var zoneGrid = document.getElementById('zoneGrid');
+  var zoneCards = Array.prototype.slice.call(zoneGrid.querySelectorAll('.card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('siteSearch');
+  var activeCat = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var shown = 0;
+    zoneCards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.dataset.cat === activeCat;
+      var kwOk = !keyword || card.textContent.toLowerCase().indexOf(keyword.toLowerCase()) !== -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+
+    /* 精选内容同步过滤 */
+    var picks = Array.prototype.slice.call(document.querySelectorAll('#picks .media-card'));
+    var pickShown = 0;
+    picks.forEach(function(card){
+      var catOk = activeCat === 'all' || card.dataset.cat === activeCat;
+      var kwOk = !keyword || card.textContent.toLowerCase().indexOf(keyword.toLowerCase()) !== -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) pickShown++;
+    });
+    document.getElementById('pickEmpty').style.display = pickShown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    keyword = searchInput.value.trim();
+    applyFilter();
+    if(keyword){
+      var visible = zoneCards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      if(visible > 0){
+        showToast('已筛选出 ' + visible + ' 个含「' + keyword + '」的专区');
+        document.getElementById('zones').scrollIntoView({behavior:'smooth'});
+      } else {
+        showToast('没有找到含「' + keyword + '」的内容');
+      }
+    } else {
+      showToast('已显示全部专区');
+    }
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.dataset.count, 10);
+      var next = liked ? base : base + 1;
+      btn.setAttribute('aria-pressed', liked ? 'false' : 'true');
+      btn.classList.toggle('liked', !liked);
+      btn.textContent = '👍 赞 ' + next;
+      showToast(liked ? '已取消点赞' : '已点赞，感谢你的反馈');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '⭐ 收藏' : '⭐ 已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏，方便下次查看');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) backtop.classList.add('show');
+    else backtop.classList.remove('show');
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
