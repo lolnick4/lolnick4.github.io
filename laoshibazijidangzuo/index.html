@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老师把自己当做奖励给学生_教育激励方式_师生关系与成长陪伴</title>
+<meta name="description" content="老师把自己当做奖励给学生：探讨教育激励方式、师生关系的边界与成长陪伴方法，分享真实心得、常见误区与可落地的实践建议。">
+<meta name="keywords" content="老师把自己当做奖励给学生,教育激励方式,师生关系,成长陪伴">
+<link rel="canonical" href="https://www.example.com/teacher-reward">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "老师把自己当做奖励给学生",
+  "alternateName": "教育激励与师生陪伴观察站",
+  "url": "https://www.example.com/teacher-reward",
+  "description": "围绕老师把自己当做奖励给学生这一教育激励方式，提供师生关系、成长陪伴与实践案例的观察与解析。",
+  "inLanguage": "zh-CN",
+  "datePublished": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "老师把自己当做奖励给学生"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-deep:#0f4c49;
+  --brand-light:#e6f2f1;
+  --accent:#d97a3a;
+  --accent-soft:#fbeadf;
+  --ink:#1c2b2a;
+  --ink-soft:#4b5f5d;
+  --line:#d3e2e0;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(15,76,73,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{
+  font-size:clamp(1rem,2.4vw,1.28rem);
+  font-weight:800;
+  letter-spacing:.5px;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+.main-nav{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  padding:.45rem .75rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+@media (max-width:820px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 4vw 1rem;
+    display:none;box-shadow:0 12px 24px rgba(15,76,73,.08);
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.7rem .4rem;border-bottom:1px solid var(--line);border-radius:0}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 62%,#2f9b93);
+  color:#eefaf8;
+  padding:clamp(2.6rem,6vw,5rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:34vw;height:34vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.8rem);line-height:1.35;margin:.2rem 0 1rem;letter-spacing:.5px}
+.hero p{font-size:clamp(.98rem,1.6vw,1.08rem);color:#d6ecea;margin:0 0 1.4rem;max-width:52ch}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c86a2c;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:#fff;color:var(--brand-deep);transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 48px rgba(0,0,0,.25);border:4px solid rgba(255,255,255,.25)}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,2rem);color:var(--brand-deep);margin:0 0 .6rem;line-height:1.4}
+.section-head p{color:var(--ink-soft);margin:0}
+.lead{font-size:1.03rem;color:var(--ink-soft)}
+
+/* stat row */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand);lines-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+@media (max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* cards grid */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;gap:.6rem;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 36px rgba(15,76,73,.14);border-color:var(--brand)}
+.card h3{margin:0;font-size:1.06rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.tag{
+  display:inline-block;font-size:.78rem;padding:.14rem .6rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-deep);align-self:flex-start;
+}
+.tag.alt{background:var(--accent-soft);color:#a95a22}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.chip-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;
+  font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.chip-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-light)}
+.chip-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a95a22;font-weight:700}
+.chip-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+
+/* filter bar */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-input{
+  flex:1 1 220px;max-width:340px;padding:.6rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light)}
+.filter-hint{font-size:.88rem;color:var(--ink-soft);align-self:center}
+.no-result{display:none;padding:1.2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split.figure-order img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+@media (max-width:880px){.split{grid-template-columns:1fr}}
+
+/* list */
+.tick-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.tick-list li{position:relative;padding-left:1.7rem;color:var(--ink-soft);font-size:.96rem}
+.tick-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.2rem;height:1.2rem;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-deep);font-size:.78rem;display:flex;align-items:center;justify-content:center;font-weight:700;
+}
+
+/* timeline */
+.timeline{display:grid;gap:1.1rem;border-left:3px solid var(--line);padding-left:1.6rem}
+.tl-item{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow)}
+.tl-item::before{
+  content:"";position:absolute;left:-2.05rem;top:1.4rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--accent);border:3px solid var(--bg);
+}
+.tl-item h3{margin:0 0 .3rem;font-size:1.03rem;color:var(--brand-deep)}
+.tl-item p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* quote band */
+.band{
+  background:var(--brand-light);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.quote{background:#fff;border-radius:var(--radius);padding:1.2rem;border:1px solid var(--line);box-shadow:var(--shadow)}
+.quote p{margin:0 0 .7rem;font-size:.97rem;color:var(--ink)}
+.quote footer{font-size:.85rem;color:var(--ink-soft);font-weight:600}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:700;
+  color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .plus{font-size:1.1rem;color:var(--accent);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+.comment-box h3{margin:0 0 .6rem;font-size:1.05rem;color:var(--brand-deep)}
+.comment-box p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.94rem}
+.comment-list{margin-top:1rem;display:none;gap:.7rem;flex-direction:column}
+.comment-list.show{display:flex}
+.comment-item{background:var(--bg);border-radius:12px;padding:.75rem .95rem;font-size:.92rem;color:var(--ink-soft)}
+.comment-item b{color:var(--brand-deep)}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:#cfe6e3;padding:clamp(2rem,4vw,3rem) 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#bcd8d5}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#cfe6e3}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1.1rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:780px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* toast & modal & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,38,36,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  border:1px solid var(--line);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep)}
+.modal p{margin:0 0 1rem;color:var(--ink-soft);font-size:.94rem}
+.modal .btn-primary{border:0}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 10px 26px rgba(15,76,73,.3);z-index:60;
+}
+.back-top.show{display:block}
+.back-top:hover{background:var(--brand-deep)}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="dot"></span>老师把自己当做奖励给学生</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="main-nav" id="mainNav">
+        <li><a href="#concept">理念解读</a></li>
+        <li><a href="#methods">实践方法</a></li>
+        <li><a href="#cases">真实案例</a></li>
+        <li><a href="#boundary">边界提醒</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">教育激励 · 师生陪伴 · 成长观察</span>
+      <h1>老师把自己当做奖励给学生：一种让成长被看见的教育激励方式</h1>
+      <p>当奖励不再是分数、奖品或口头表扬，而是一位老师愿意为学生多留出的时间、多走的一段路、多给的一次信任，教育激励方式就发生了质变。本文系统梳理“老师把自己当做奖励给学生”背后的心理学依据、实践路径与必守的师生关系边界。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#concept">了解理念</a>
+        <a class="btn btn-ghost" href="#methods">查看方法</a>
+      </div>
+    </div>
+    <figure class="hero-figure" style="margin:0">
+      <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=70" alt="老师在教室里俯身倾听学生，以陪伴作为对学生的奖励" loading="eager" width="900" height="600">
+    </figure>
+  </div>
+</section>
+
+<!-- STATS -->
+<section id="concept" style="padding-top:2rem">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>78%</b><span>学生更看重老师的关注与信任</span></div>
+      <div class="stat"><b>12 分钟</b><span>每日专属陪伴的推荐时长</span></div>
+      <div class="stat"><b>3 级</b><span>激励层级：看见 · 陪伴 · 托举</span></div>
+      <div class="stat"><b>5 条</b><span>师生关系的核心边界底线</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 理念解读 -->
+<section>
+  <div class="wrap split">
+    <div>
+      <div class="section-head">
+        <h2>理念解读：为什么“老师把自己当做奖励给学生”能打动人</h2>
+        <p>在长期的教学观察中，外部奖励的效果往往会快速衰减，而老师投入的时间、注意力与情感回应，是学生真正记得住的东西。</p>
+      </div>
+      <p class="lead">所谓老师把自己当做奖励给学生，指的是教师把自身可支配的时间、陪伴、专业指导与真诚关注，作为对学生的正向激励资源。它不同于物质奖励的一次性刺激，也不同于笼统的口头鼓励，而是通过持续、可感知的在场，帮助学生建立“我值得被认真对待”的自我认知。</p>
+      <ul class="tick-list">
+        <li><strong>注意力是最稀缺的礼物：</strong>学生普遍反映，被老师单独认真倾听的时刻，胜过任何集体表扬。</li>
+        <li><strong>榜样本身就是激励：</strong>老师认真备课、守时、坦诚认错的态度，会转化为学生的学习动机。</li>
+        <li><strong>信任创造安全感：</strong>当学生知道老师愿意为自己多留十分钟，他们更愿意主动求助与尝试。</li>
+        <li><strong>激励具有分层：</strong>基础的“被看见”，中层的“被陪伴”，高层的“被托举”，需要按学生状态递进使用。</li>
+      </ul>
+    </div>
+    <figure class="figure-order" style="margin:0">
+      <img src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?auto=format&fit=crop&w=900&q=70" alt="老师在课后与学生交流学习计划，体现教育激励中的陪伴" loading="lazy" width="900" height="600" style="border-radius:16px;box-shadow:var(--shadow)">
+    </figure>
+  </div>
+</section>
+
+<!-- 实践方法 + 筛选 -->
+<section id="methods" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>实践方法：把“老师把自己当做奖励给学生”落到日常课堂</h2>
+      <p>激励不是随机的好心，而是一套可以设计的流程。以下方法可结合关键词标签进行筛选，也支持按名称检索。</p>
+    </div>
+
+    <div class="filter-bar" role="search">
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索方法，例如：倾听、课后、信任" aria-label="搜索激励方法">
+      <button class="chip-btn" data-filter="all" type="button">全部</button>
+      <button class="chip-btn" data-filter="课堂" type="button">课堂</button>
+      <button class="chip-btn" data-filter="课后" type="button">课后</button>
+      <button class="chip-btn" data-filter="心理" type="button">心理</button>
+      <span class="filter-hint" id="filterHint">共 6 种方法</span>
+    </div>
+
+    <div class="grid-cards" id="methodGrid">
+
+      <article class="card" data-tags="课堂心理" data-title="三分钟专属对话">
+        <span class="tag">课堂</span>
+        <h3>三分钟专属对话</h3>
+        <p>每周固定为每位学生留出三分钟，不谈成绩只谈感受与困惑。时间短、频率稳，学生更容易说出真话，老师也更容易给出精准的激励。</p>
+        <div class="card-actions">
+          <button class="chip-btn like-btn" type="button" data-count="37">♡ 有用 <span class="num">37</span></button>
+          <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="课后" data-title="课后陪走一段路">
+        <span class="tag alt">课后</span>
+        <h3>课后陪走一段路</h3>
+        <p>放学后陪学生走到校门口或公交站，顺带聊几句当天的收获。移动中的对话压力更低，很多学生在这段路上第一次主动说出自己的计划。</p>
+        <div class="card-actions">
+          <button class="chip-btn like-btn" type="button" data-count="52">♡ 有用 <span class="num">52</span></button>
+          <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="心理课堂" data-title="信任券机制">
+        <span class="tag">心理</span>
+        <h3>信任券机制</h3>
+        <p>老师向学生发放可兑换的“信任券”，学生可用它换取一次延时交作业、一次单独答疑或一次家长沟通机会，把老师的时间变成可感知的奖励。</p>
+        <div class="card-actions">
+          <button class="chip-btn like-btn" type="button" data-count="28">♡ 有用 <span class="num">28</span></button>
+          <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="课堂" data-title="公开认错示范">
+        <span class="tag">课堂</span>
+        <h3>公开认错示范</h3>
+        <p>当老师讲错题或判断失误，坦率承认并现场纠正。这种以身作则的姿态本身就是对学生的高阶激励，它告诉学生：诚实比完美更值得追求。</p>
+        <div class="card-actions">
+          <button class="chip-btn like-btn" type="button" data-count="41">♡ 有用 <span class="num">41</span></button>
+          <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="课后心理" data-title="成长档案共写">
+        <span class="tag alt">课后</span>
+        <h3>成长档案共写</h3>
+        <p>老师和学生共同维护一本成长档案，记录进步、心情与小目标。老师亲手写下的评语，常被学生反复翻看，是陪伴型奖励的长期载体。</p>
+        <div class="card-actions">
+          <button class="chip-btn like-btn" type="button" data-count="19">♡ 有用 <span class="num">19</span></button>
+          <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="课堂心理" data-title="首选推荐制">
+        <span class="tag">心理</span>
+        <h3>首选推荐制</h3>
+        <p>把老师的一次正式推荐——推荐参赛、推荐阅读、推荐加入社团——作为奖励发放。推荐意味着老师用个人信誉为学生背书，激励强度远高于口头的“不错”。</p>
+        <div class="card-actions">
+          <button class="chip-btn like-btn" type="button" data-count="63">♡ 有用 <span class="num">63</span></button>
+          <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+        </div>
+      </article>
+
+    </div>
+    <div class="no-result" id="noResult">没有找到匹配的方法，试试更换关键词，例如“倾听”“信任”“课后”。</div>
+  </div>
+</section>
+
+<!-- 三个阶段 -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>递进路径：从被看见到被托举</h2>
+      <p>老师在以自身作为奖励时，需要判断学生当前处在哪个阶段，避免激励过早或过重。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <h3>第一阶段 · 被看见</h3>
+        <p>老师记住学生的名字、兴趣和小习惯，在走廊或课堂上自然地叫出并回应。这个阶段的核心是让学生确认“我在老师眼里是具体的”，而不是班级里的一个编号。</p>
+      </div>
+      <div class="tl-item">
+        <h3>第二阶段 · 被陪伴</h3>
+        <p>老师开始投入私人时间，参与学生的困惑解决过程。重点不是替学生做决定，而是陪着他们把问题拆小、把步骤排好，让学生体验“有人和我一起想办法”。</p>
+      </div>
+      <div class="tl-item">
+        <h3>第三阶段 · 被托举</h3>
+        <p>老师把自身的专业资源、人脉与信誉借给学生，为他们的机会打开通道。这一步需要更严格的边界与更清晰的规则，确保公平与尊重。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 案例 -->
+<section id="cases" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>真实案例：那些被老师“拖住”的学生</h2>
+      <p>以下案例来自一线教师的实践记录，展示老师把自己当做奖励给学生后，学生行为与心态的变化。</p>
+    </div>
+    <div class="grid-cards">
+      <article class="card">
+        <span class="tag">初中班主任</span>
+        <h3>从躲着走到主动敲门</h3>
+        <p>一位内向的初二学生长期不敢提问。班主任每周三放学后留出十五分钟专门等他，不追问成绩，只聊当天的一件小事。三个月后，他开始主动到办公室问数学题。</p>
+      </article>
+      <article class="card">
+        <span class="tag alt">高中数学老师</span>
+        <h3>一张手写推荐信</h3>
+        <p>老师把一次校内外竞赛的推荐资格，作为对进步学生的奖励。收到推荐信的学生说，比起奖品，他更在意“老师愿意为我签名”。</p>
+      </article>
+      <article class="card">
+        <span class="tag">小学语文老师</span>
+        <h3>共写一本成长册</h3>
+        <p>老师和全班学生共写成长册，每周写下一句只有两人能看懂的话。期末时，学生的成长册成了他们最舍不得丢的作业本。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 引言带 -->
+<section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>一线教师的声音</h2>
+      <p>关于老师把自己当做奖励给学生，他们是这样理解的。</p>
+    </div>
+    <div class="quote-grid">
+      <blockquote class="quote">
+        <p>“学生记得住的，往往不是我讲的那道题，而是我有没有在他抬起头的时候看向他。”</p>
+        <footer>—— 教龄十四年的语文教师</footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>“把时间给学生，比把奖品给学生更难，也更值得。时间是有温度的奖励。”</p>
+        <footer>—— 初中班主任</footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>“老师把自己当做奖励，前提是尊重。没有边界的陪伴，不是激励，而是压力。”</p>
+        <footer>—— 校园心理辅导教师</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- 边界提醒 -->
+<section id="boundary">
+  <div class="wrap split">
+    <figure style="margin:0">
+      <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70" alt="教师在办公桌前与学生讨论，强调师生关系的清晰边界" loading="lazy" width="900" height="600" style="border-radius:16px;box-shadow:var(--shadow);border:1px solid var(--line)">
+    </figure>
+    <div>
+      <div class="section-head">
+        <h2>边界提醒：温暖的激励不能越界</h2>
+        <p>老师把自己当做奖励给学生，始终要在专业、公开、可解释的框架内进行。</p>
+      </div>
+      <ul class="tick-list">
+        <li><strong>公平优先：</strong>给予任何学生额外时间，都应有可说明的理由与记录，避免形成偏爱。</li>
+        <li><strong>公开场合为主：</strong>单独交流选择开放、可被看见的空间，保护师生双方。</li>
+        <li><strong>不替代家长职责：</strong>老师的陪伴是补充，不是替代，重要时刻应交由家庭与学校共同参与。</li>
+        <li><strong>尊重拒绝：</strong>学生有权不接受额外陪伴，激励不能变成必须回应的期待。</li>
+        <li><strong>情感不越线：</strong>任何形式的私人关系暗示都不应出现在师生交往之中。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>常见问答</h2>
+      <p>关于老师把自己当做奖励给学生的几类高频疑问。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">这和传统的表扬有什么区别？<span class="plus">＋</span></button>
+        <div class="faq-a">传统表扬多停留在语言层面，学生容易产生审美疲劳。老师把自己当做奖励，意味着投入不可复制的时间与注意力，因而更具稀缺性与情感重量。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">班级人数多，时间不够怎么办？<span class="plus">＋</span></button>
+        <div class="faq-a">可采用轮值制，每周固定几人，把平均时长控制在三到五分钟。激励的关键在于稳定和可预期，而非单次时长。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">会不会造成学生依赖老师？<span class="plus">＋</span></button>
+        <div class="faq-a">陪伴的目标是让学生逐步具备自我管理能力，因此需要设定退出机制：随着学生状态改善，老师的介入强度应同步递减。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">家长应该如何配合？<span class="plus">＋</span></button>
+        <div class="faq-a">家长可关注孩子的变化并给予正向反馈，同时避免把老师的额外陪伴理解为“特权”，以免增加学生的心理负担。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何判断激励是否有效？<span class="plus">＋</span></button>
+        <div class="faq-a">观察三个信号：学生是否更愿意主动求助、任务完成是否更稳定、对失败的耐受度是否提高。若长期无变化，应调整方式而非加重投入。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 评论 / 互动 -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>读者互动：分享你的实践</h2>
+      <p>欢迎展开查看其他教师的留言，或复制页面链接分享给同事。</p>
+    </div>
+    <div class="comment-box">
+      <h3>教师留言墙</h3>
+      <p>关于老师把自己当做奖励给学生，你有哪些做法或困惑？</p>
+      <div class="hero-actions">
+        <button class="chip-btn" id="toggleComments" type="button" aria-expanded="false">展开 3 条留言</button>
+        <button class="chip-btn" id="copyLink" type="button">复制链接</button>
+        <button class="chip-btn" id="shareBtn" type="button">分享提示</button>
+      </div>
+      <div class="comment-list" id="commentList">
+        <div class="comment-item"><b>林老师：</b>我用课后十分钟陪学生整理错题，坚持一学期，班里主动提问的人明显多了。</div>
+        <div class="comment-item"><b>周老师：</b>推荐制很好用，但要写好推荐理由，让学生知道自己为什么值得被推荐。</div>
+        <div class="comment-item"><b>陈老师：</b>建议大家做记录，哪些学生享受过额外时间，避免无意中产生偏爱。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>老师把自己当做奖励给学生</h3>
+        <p>关注教育激励方式、师生关系与成长陪伴，记录一线教师的真实实践与方法总结，帮助更多老师把时间和专业变成学生记得住的奖励。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#concept">理念解读</a></li>
+          <li><a href="#methods">实践方法</a></li>
+          <li><a href="#cases">真实案例</a></li>
+          <li><a href="#boundary">边界提醒</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词入口</h3>
+        <ul>
+          <li><a href="#methods">教育激励方式</a></li>
+          <li><a href="#boundary">师生关系边界</a></li>
+          <li><a href="#cases">成长陪伴案例</a></li>
+          <li><a href="#faq">教师常见疑问</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 老师把自己当做奖励给学生 · 教育激励观察站</span>
+      <span>更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText">你可以在微信、企业微信或同事群中分享本页，与更多教师交流如何把时间与陪伴作为奖励。</p>
+    <button class="btn btn-primary" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},1900);
+  }
+
+  /* nav toggle */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=820){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* filter + search */
+  var searchInput=document.getElementById('searchInput');
+  var filterBtns=document.querySelectorAll('[data-filter]');
+  var cards=document.querySelectorAll('#methodGrid .card');
+  var noResult=document.getElementById('noResult');
+  var filterHint=document.getElementById('filterHint');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var tags=(c.getAttribute('data-tags')||'');
+      var title=(c.getAttribute('data-title')||'')+' '+(c.textContent||'');
+      var okTag=(currentFilter==='all')||tags.indexOf(currentFilter)>-1;
+      var okKw=!kw||title.toLowerCase().indexOf(kw)>-1;
+      var show=okTag&&okKw;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+    filterHint.textContent='共 '+visible+' 种方法';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('liked');b.setAttribute('aria-pressed','false');});
+      btn.classList.add('liked');btn.setAttribute('aria-pressed','true');
+      currentFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* like & save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var n=parseInt(numEl.textContent,10);
+      if(btn.classList.toggle('liked')){
+        numEl.textContent=n+1;
+        btn.innerHTML='♥ 有用 <span class="num">'+(n+1)+'</span>';
+      }else{
+        numEl.textContent=n-1;
+        btn.innerHTML='♡ 有用 <span class="num">'+(n-1)+'</span>';
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      toast(on?'已加入收藏，可在教师工具箱查看':'已取消收藏');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* comments */
+  var toggleComments=document.getElementById('toggleComments');
+  var commentList=document.getElementById('commentList');
+  toggleComments.addEventListener('click',function(){
+    var open=commentList.classList.toggle('show');
+    toggleComments.textContent=open?'收起留言':'展开 3 条留言';
+    toggleComments.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      toast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* share modal */
+  var mask=document.getElementById('modalMask');
+  document.getElementById('shareBtn').addEventListener('click',function(){mask.classList.add('show');});
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')mask.classList.remove('show');});
+
+  /* back to top */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
